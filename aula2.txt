@@ -1,3 +1,7 @@
+agora este arquivo foi alerado na vps ok 
+
+
+
 Arquivo criado diretamente no GitHub.
 
 Aula 2 - Fluxo básico do Git
