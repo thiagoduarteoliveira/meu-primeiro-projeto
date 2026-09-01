@@ -1,0 +1,3 @@
+Arquivo criado diretamente no GitHub.
+
+Aula 2 - Fluxo básico do Git
